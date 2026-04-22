@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Gita & Latif</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="locked"> <audio id="bg-music" loop>
+    <source src="lagu.mp3" type="audio/mpeg">
+</audio>
+    </audio>
+
+    <div id="music-control" onclick="toggleMusic()">
+        🎵
+    </div>
+
+    <div id="cover-screen" class="cover-screen">
+        <div class="cover-content">
+            <p class="small-text">The Wedding Of</p>
+            <h1 class="script-font">Gita Puspita & Latif Munajib</h1>
+            <div class="guest-name">
+                <p>Kepada Yth.<br>Bapak/Ibu/Saudara/i</p>
+                <strong>Tamu Undangan</strong>
+            </div>
+            <button class="btn-open" onclick="bukaUndangan()">Buka Undangan 💌</button>
+        </div>
+    </div>
+
+    <div class="bg-illustration"></div>
+
+    <main class="main-content" id="main-content">
+        
+        <section class="section hero" data-aos="zoom-in" data-aos-delay="500">
+            <p class="small-text">Undangan Pernikahan</p>
+            <h1 class="script-font">Gita & Latif</h1>
+            <p class="date">30 Mei 2026</p>
+        </section>
+
+        <section class="section quote" data-aos="fade-up">
+            <p>"Dan segala sesuatu Kami ciptakan berpasang-pasangan agar kamu mengingat (kebesaran Allah)"</p>
+            <span>- QS. Az-Zariyat: 49 -</span>
+        </section>
+
+        <section class="section couple">
+            <div class="person" data-aos="fade-right">
+                <h2 class="script-font name">Gita Puspita</h2>
+                <p>Putri dari Bapak Muchidin<br>& Ibu Zaitun</p>
+            </div>
+            <h2 class="script-font ampersand" data-aos="zoom-in">&</h2>
+            <div class="person" data-aos="fade-left">
+                <h2 class="script-font name">Latif Munajib</h2>
+                <p>Putra dari Bapak Sya'roni<br>& Ibu Karipah</p>
+            </div>
+        </section>
+
+        <section class="section story" data-aos="fade-up">
+            <h3 class="title">Kisah Kita</h3>
+            <p class="text-content">
+                Awal pertemuan kami terjadi secara sederhana, tanpa rencana besar. Seiring waktu, kebersamaan tumbuh menjadi rasa saling percaya dan memahami. Hingga akhirnya, kami memutuskan untuk melangkah bersama menuju ikatan yang lebih indah.
+            </p>
+        </section>
+
+        <section class="section event" data-aos="fade-up">
+            <h3 class="title">Waktu & Tempat</h3>
+            
+           <div class="event-box" data-aos="fade-up" data-aos-duration="1000">
+    <h4 class="event-subtitle">💍 Akad Nikah</h4>
+    <div class="event-details">
+        <div class="time"><p>08.00 - 10.00</p><p>WIB</p></div>
+        <div class="divider-vertical"></div>
+        <div class="date-box"><p>Sabtu, 30 Mei</p><p>2026</p></div>
+    </div>
+    <p class="location">Karangbenda Rt 02 Rw 07 Margasari-Tegal</p>
+    <a href="https://maps.app.goo.gl/caosSAorqR4wxjkN8" target="_blank" class="btn-maps">Lihat Lokasi</a>
+</div>
+
+            <div class="event-box" style="margin-top: 30px;">
+                <h4 class="event-subtitle">🌸 Resepsi</h4>
+                <div class="event-details">
+                    <div class="time"><p>09.00 - 15.00</p><p>WIB</p></div>
+                    <div class="divider-vertical"></div>
+                    <div class="date-box"><p>Minggu, 31 Mei</p><p>2026</p></div>
+                </div>
+                <p class="location">Kesuben Rt 03 Rw 07 Kec. Lebaksiu Kab. Tegal</p>
+                <a href="https://maps.app.goo.gl/KEvMh6Qmz2Tev8M86" target="_blank" class="btn-maps">Lihat Lokasi</a>
+</div>
+            </div>
+        </section>
+
+        <section class="section gallery" data-aos="fade-up">
+            <h3 class="title">Galeri Bahagia</h3>
+            <div class="photo-grid">
+                <img src="images/foto1.png" alt="Foto 1">
+                <img src="images/foto2.jpg" alt="Foto 2">
+                <img src="images/foto3.jpg" alt="Foto 3">
+            </div>
+        </section>
+        <section class="section gift" data-aos="fade-up">
+            <h3 class="title">Tanda Kasih</h3>
+            <p class="text-content">Doa restu Anda adalah hadiah terindah. Namun jika Anda ingin memberikan tanda kasih, dapat disalurkan melalui:</p>
+            <div class="bank-box">
+                <p><strong>BCA - 3621238564</strong></p>
+                <p>a.n. Latif Munajib</p>
+                <button class="btn-copy" onclick="copyRekening()">Salin Rekening</button>
+            </div>
+        </section>
+
+        <section class="section guestbook" data-aos="fade-up">
+            <h3 class="title">Ucapan & Kehadiran</h3>
+            <form id="rsvpForm">
+                <input type="text" id="namaTamu" placeholder="Nama Anda" required>
+                <select id="konfirmasi" required>
+                    <option value="" disabled selected>Konfirmasi Kehadiran</option>
+                    <option value="Hadir">Akan Hadir</option>
+                    <option value="Tidak Hadir">Maaf, Tidak Bisa Hadir</option>
+                </select>
+                <textarea id="ucapan" rows="3" placeholder="Tulis ucapan selamat..." required></textarea>
+                <button type="submit" class="btn-submit">Kirim Ucapan</button>
+            </form>
+            <div class="wish-list" id="wishList"></div>
+        </section>
+
+        <section class="section footer">
+            <h2 class="script-font">Terima Kasih</h2>
+            <p>Gita & Latif</p>
+        </section>
+
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
